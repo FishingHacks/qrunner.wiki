@@ -1945,4 +1945,4 @@ edit(file);
 ## API Namespace
 [back to the top](#)
 
-> All above-mentioned functions are available in the API namespace. This means, you can call `widget(...)` and `API.widget(...)` and it will do the exact same.
+> All above-mentioned functions are available in the API namespace. This means, you can call [`widget(...)`](#widget) and [`API.widget(...)`](#widget) and it will do the exact same.
