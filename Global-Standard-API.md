@@ -1,4 +1,11 @@
+# Links
+
+[open](#open) | [notify](#notify) | [clipboard.copy](#clipboardcopy) | [clipboard.paste](#clipboardpaste) | [fs.copy](#fscopy) | [fs.move](#fsmove) | [fs.link](#fslink) | [fs.listDir](#fslistDir) | [fs.removeFile](#fsremoveFile) | [fs.removeDir](#fsremoveDir) | [fs.delete](#fsdelete) | [fs.createDir](#fscreateDir) | [fs.isFile](#fsisFile) | [fs.isDir](#fsisDir) | [fs.ensureDir](#fsensureDir) | [fs.ensureFile](#fsensureFile) | [fs.tree](#fstree) | [fs.findFiles](#fsfindFiles) | [fs.getCwd](#fsgetCwd) | [fs.copySync](#fscopySync) | [fs.moveSync](#fsmoveSync) | [fs.linkSync](#fslinkSync) | [fs.listDirSync](#fslistDirSync) | [fs.removeFileSync](#fsremoveFileSync) | [fs.removeDirSync](#fsremoveDirSync) | [fs.deleteSync](#fsdeleteSync) | [fs.createDirSync](#fscreateDirSync) | [fs.isFileSync](#fsisFileSync) | [fs.isDirSync](#fsisDirSync) | [fs.ensureDirSync](#fsensureDirSync) | [fs.ensureFileSync](#fsensureFileSync) | [fs.treeSync](#fstreeSync) | [fs.findFilesSync](#fsfindFilesSync) | [npm](#npm) | [getPackageManager](#getPackageManager) | [env](#env) | [timeToMs](#timeToMs) | [sleep](#sleep) | [sleepSync](#sleepSync) | [getEnvFile](#getEnvFile) | [getHomePath](#getHomePath) | [logToFile](#logToFile) | [logToFileSync](#logToFileSync) | [clearAllIntervals](#clearAllIntervals) | [clearAllTimeouts](#clearAllTimeouts) | [isWin](#isWin) | [isMac](#isMac) | [isLinux](#isLinux) | [md](#md) | [send](#send) | [sendWithResponse](#sendWithResponse) | [cd](#cd) | [getLogDir](#getLogDir) | [getLogFile](#getLogFile) | [getPackageDir](#getPackageDir) | [arg](#arg) | [hide](#hide) | [show](#show) | [spawn](#spawn) | [highlight](#highlight) | [getHljsStyle](#getHljsStyle) | [widget](#widget) | [dev](#dev) | [updateWidget](#updateWidget) | [get](#get) | [db](#db) | [loader](#loader) | [setTabs](#setTabs) | [removeTabs](#removeTabs) | [onTab](#onTab) | [div](#div) | [resetDiv](#resetDiv) | [setTab](#setTab) | [drop](#drop) | [edit](#edit) | [onEvent](#onEvent) | [closeWidget](#closeWidget) | [startDrag](#startDrag) | [textarea](#textarea) | [tmp](#tmp) | [API Namespace](#API-Namespace)
+
+---
+
 ## open
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -33,6 +40,7 @@ open(path);
 ---
 
 ## notify
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -52,6 +60,7 @@ notify('test-script.ts', 'You ran the test script!');
 ---
 
 ## clipboard.copy
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -72,6 +81,7 @@ clipboard.copy(credential);
 ---
 
 ## clipboard.paste
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -91,6 +101,7 @@ clipboard.paste('Test text');
 ---
 
 ## fs.copy
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -111,6 +122,7 @@ fs.copy(from, await arg('Copy from ' + from + ' To:'));
 ---
 
 ## fs.move
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -131,6 +143,7 @@ fs.move(from, await arg('Move from ' + from + ' To:'));
 ---
 
 ## fs.link
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -151,6 +164,7 @@ fs.link(from, await arg('Link from ' + from + ' To:'));
 ---
 
 ## fs.listDir
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -171,6 +185,7 @@ $(await arg('Select application', entries));
 ---
 
 ## fs.removeFile
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -191,6 +206,7 @@ fs.removeFile(join(getHomePath(), '.qrunner/logs/console.log'));
 ---
 
 ## fs.removeDir
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -211,6 +227,7 @@ fs.removeDir(join(getHomePath(), '.qrunner'));
 ---
 
 ## fs.delete
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -231,6 +248,7 @@ fs.delete(join(getHomePath(), '.qrunner'));
 ---
 
 ## fs.createDir
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -251,6 +269,7 @@ fs.createDir(join(getHomePath(), '.qrunner/tmp'));
 ---
 
 ## fs.isFile
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -270,6 +289,7 @@ if (!(await fs.isFile(join(getHomePath(), '.qrunner/logs/console.log'))))
 ---
 
 ## fs.isDir
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -291,6 +311,7 @@ if (!(await fs.isDir(join(getHomePath(), '.qrunner'))))
 ---
 
 ## fs.ensureDir
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -311,6 +332,7 @@ fs.ensureDir(join(getHomePath(), '.qrunner'));
 ---
 
 ## fs.ensureFile
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -331,6 +353,7 @@ fs.ensureFile(join(getHomePath(), '.qrunner/logs/console.log'), '');
 ---
 
 ## fs.tree
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -356,6 +379,7 @@ open(file);
 ---
 
 ## fs.findFiles
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -395,6 +419,7 @@ open(file);
 ---
 
 ## fs.getCwd
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -414,6 +439,7 @@ notify('cwd', fs.getCwd());
 ---
 
 ## fs.copySync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -434,6 +460,7 @@ fs.copySync(from, await arg('Copy from ' + from + ' To:'));
 ---
 
 ## fs.moveSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -452,6 +479,7 @@ fs.moveSync(from, await arg('Move from ' + from + ' To:'));
 ---
 
 ## fs.linkSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -472,6 +500,7 @@ fs.linkSync(from, await arg('Link from ' + from + ' To:'));
 ---
 
 ## fs.listDirSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -492,6 +521,7 @@ $(await arg('Select application', entries));
 ---
 
 ## fs.removeFileSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -512,6 +542,7 @@ fs.removeFileSync(join(getHomePath(), '.qrunner/logs/console.log'));
 ---
 
 ## fs.removeDirSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -532,6 +563,7 @@ fs.removeDirSync(join(getHomePath(), '.qrunner'));
 ---
 
 ## fs.deleteSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -552,6 +584,7 @@ fs.deleteSync(join(getHomePath(), '.qrunner'));
 ---
 
 ## fs.createDirSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -572,6 +605,7 @@ fs.createDirSync(join(getHomePath(), '.qrunner/tmp'));
 ---
 
 ## fs.isFileSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -592,6 +626,7 @@ if (!fs.isFileSync(join(getHomePath(), '.qrunner/logs/console.log')))
 ---
 
 ## fs.isDirSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -613,6 +648,7 @@ if (!fs.isDirSync(join(getHomePath(), '.qrunner')))
 ---
 
 ## fs.ensureDirSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -633,6 +669,7 @@ fs.ensureDirSync(join(getHomePath(), '.qrunner'));
 ---
 
 ## fs.ensureFileSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -653,6 +690,7 @@ fs.ensureFileSync(join(getHomePath(), '.qrunner/logs/console.log'), '');
 ---
 
 ## fs.treeSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -678,6 +716,7 @@ open(file);
 ---
 
 ## fs.findFilesSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -750,6 +789,7 @@ else notify('Program checker', program + ' is installed!');
 ---
 
 ## npm
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -779,6 +819,7 @@ clipboard.copy(faker.name.firstName());
 ---
 
 ## getPackageManager
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -798,6 +839,7 @@ notify('Package manager', 'You have ' + getPackageManager() + ' installed!');
 ---
 
 ## env
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -819,6 +861,7 @@ console.log('Secret: ' + secret);
 ---
 
 ## timeToMs
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -854,6 +897,7 @@ console.log(
 ---
 
 ## sleep
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -877,6 +921,7 @@ console.log('after 10s cooldown');
 ---
 
 ## sleepSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -900,6 +945,7 @@ console.log('after 10s cooldown');
 ---
 
 ## getEnvFile
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -922,6 +968,7 @@ function resetEnv() {
 ---
 
 ## getHomePath
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -939,6 +986,7 @@ console.log('Home path:', getHomePath());
 ---
 
 ## logToFile
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -962,6 +1010,7 @@ logToFile('info', 'Test %s!', 'info log');
 ---
 
 ## logToFileSync
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -985,6 +1034,7 @@ logToFileSync('info', 'Test %s!', 'info log');
 ---
 
 ## clearAllIntervals
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1005,6 +1055,7 @@ setTimeout(clearAllIntervals, 10000);
 ---
 
 ## clearAllTimeouts
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1025,6 +1076,7 @@ clearAllTimeout();
 ---
 
 ## isWin
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1045,6 +1097,7 @@ else console.log('Env is not windows');
 ---
 
 ## isMac
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1065,6 +1118,7 @@ else console.log('Env is not MacOS');
 ---
 
 ## isLinux
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1085,6 +1139,7 @@ else console.log('Env is not Linux');
 ---
 
 ## md
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1108,6 +1163,7 @@ div(md(text));
 ---
 
 ## send
+[back to the top](#)
 
 ```typescript
 declare enum Channel {
@@ -1152,6 +1208,7 @@ send(channels.OPEN, { path: await arg('path') });
 ---
 
 ## sendWithResponse
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1174,6 +1231,7 @@ console.log('Secret:', secret);
 ---
 
 ## cd
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1196,6 +1254,7 @@ console.log(fs.getCwd());
 ---
 
 ## getLogDir
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1217,6 +1276,7 @@ fs.listDirSync(getLogDir()).forEach((el) =>
 ---
 
 ## getLogFile
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1237,6 +1297,7 @@ appendFileSync(getLogFile(), 'custom message\n');
 ---
 
 ## getPackageDir
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1259,6 +1320,7 @@ else console.log('eztube is not installed');
 ---
 
 ## arg
+[back to the top](#)
 
 ```typescript
 declare interface ArgOption {
@@ -1290,6 +1352,7 @@ console.log('You typed: %s!', await arg('input something!'));
 ---
 
 ## hide
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1310,6 +1373,7 @@ setTimeout(show, 1000);
 ---
 
 ## show
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1330,6 +1394,7 @@ setTimeout(show, 1000);
 ---
 
 ## spawn
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1352,6 +1417,7 @@ notify('Launcher', 'launched discord');
 ---
 
 ## highlight
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1375,6 +1441,7 @@ div(html);
 ---
 
 ## getHljsStyle
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1398,6 +1465,7 @@ div(html);
 ---
 
 ## widget
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1423,6 +1491,7 @@ setTimeout(() => updateWidget(w_id, getHTML()), 250);
 ---
 
 ## dev
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1442,6 +1511,7 @@ dev(JSON.parse(await textarea('Input json object:')));
 ---
 
 ## updateWidget
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1467,6 +1537,7 @@ setTimeout(() => updateWidget(w_id, getHTML()), 250);
 ---
 
 ## get
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1492,6 +1563,7 @@ else console.log('Stars in %s: %d!', 'FishingHacks/qrunner', stars);
 ---
 
 ## db
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1526,6 +1598,7 @@ onTab('value', () => div(value));
 ---
 
 ## loader
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1556,6 +1629,7 @@ l.stop('Timer done!');
 ---
 
 ## setTabs
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1582,6 +1656,7 @@ onTab('b', async () => await arg('b'));
 ---
 
 ## removeTabs
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1602,6 +1677,7 @@ onTab('test-tab', async () => await arg('test-tab'));
 ---
 
 ## onTab
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1624,6 +1700,7 @@ onTab('b', async () => await arg('b'));
 ---
 
 ## div
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1647,6 +1724,7 @@ div(html);
 ---
 
 ## resetDiv
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1670,6 +1748,7 @@ resetDiv(); // alias for div('');
 ---
 
 ## setTab
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1691,6 +1770,7 @@ onTab('cant-reach', () => setTab('normal'));
 ---
 
 ## drop
+[back to the top](#)
 
 ```typescript
 declare interface DropFile {
@@ -1716,6 +1796,7 @@ notify('Copied', 'Copied data-uri to your clipboard!');
 ---
 
 ## edit
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1738,6 +1819,7 @@ edit(file);
 ---
 
 ## onEvent
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1771,6 +1853,7 @@ unregister = onEvent('close', (w_id) => {
 ---
 
 ## closeWidget
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1796,6 +1879,7 @@ closeWidget(w_id);
 ---
 
 ## startDrag
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1816,6 +1900,7 @@ startDrag(join(getLogDir(), 'console.log'));
 ---
 
 ## textarea
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1835,6 +1920,7 @@ div(await textarea('HTML code:'));
 ---
 
 ## tmp
+[back to the top](#)
 
 **Typedefinition**
 ```typescript
@@ -1857,5 +1943,6 @@ edit(file);
 ---
 
 ## API Namespace
+[back to the top](#)
 
 > All above-mentioned functions are available in the API namespace. This means, you can call `widget(...)` and `API.widget(...)` and it will do the exact same.
