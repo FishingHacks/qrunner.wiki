@@ -45,3 +45,15 @@ Download the latest `qrunner-setup.exe` file and run it
 
 ## Linux
 Download the latest `qrunner.AppImage` file and replace your old one. Don't forget to make it runnable by using `chmod +x <qrunner-appimage-path>`
+
+# Setting up the development environment
+
+> **Note**
+>
+> I personally use pnpm, and would highly recommend you do too. You can install it by using `npm i -g pnpm`. Don't forget to prefix it with `sudo` if you are on linux
+
+Without the qrunner devscript:
+- Clone the repository by running `git clone https://github.com/FishingHacks/qrunner`. If you are using ssh, clone using `git clone git@github.com:FishingHacks/qrunner.git`
+- Install all dependencies by running `pnpm install`
+- Start qrunner by running `pnpm start`
+- Package qrunner by running `pnpm package`. This will package qrunner to a version matching your current OS.
