@@ -62,7 +62,7 @@ This tab gives you info about which scripts are currently running
 
 This tab gives you informations about which npm packages are currently installed. You can manage them from here.
 
-## Keybinds
+### Keybinds
 
 - `+`: install package
 - `↵`: uninstall package
