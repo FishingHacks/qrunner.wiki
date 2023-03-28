@@ -20,7 +20,7 @@
 - [**Windows**](https://github.com/FishingHacks/qrunner/wiki/Installation#windows)
     - [Run on startup](https://github.com/FishingHacks/qrunner/wiki/Installation#run-on-startup)
 - [**Linux**](https://github.com/FishingHacks/qrunner/wiki/Installation#linux)
-    - Run on startup: [**i3wm**](https://github.com/FishingHacks/qrunner/wiki/Installation#i3) | [**dwm**](https://github.com/FishingHacks/qrunner/wiki/Installation#dwm) | [**gnome**](https://github.com/FishingHacks/qrunner/wiki/Installation#gnome)
+    - Run on startup: [**i3wm**](https://github.com/FishingHacks/qrunner/wiki/Installation#i3) | [**dwm**](https://github.com/FishingHacks/qrunner/wiki/Installation#dwm) | [**gnome**](https://github.com/FishingHacks/qrunner/wiki/Installation#gnome) | [**Concept**](https://github.com/FishingHacks/qrunner/wiki/Installation#run-on-startup-1)
 - [Updating -> **Windows**](https://github.com/FishingHacks/qrunner/wiki/Installation#windows-1)
 - [Updating -> **Linux**](https://github.com/FishingHacks/qrunner/wiki/Installation#linux-1)
 - [**Dev environment**](https://github.com/FishingHacks/qrunner/wiki/Installation#setting-up-the-development-environment)
