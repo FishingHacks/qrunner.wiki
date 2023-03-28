@@ -1,17 +1,15 @@
-# Navigation
-
-## Tabs
-
-The main concept are "tabs". Tabs are different pages to split up content easily. The tabbar can be found right underneath the searchbar. You can navigate to a tab by clicking on it or using `←` or `→` to reach it.
-
-## Lists
+# Lists
 
 Like tabs, lists can be found in a lot of places, such as the scriptrunner (`Scripts` tab), argument input (Will open when a script called `arg(...)`) or the script creator (`New` tab). You can navigate them by scroll around and then clicking on an element or by using `↑` or `↓`.
 
-## Global Keybinds
+# Global Keybinds
 
 - `F1`: This opens the qrunner wiki
 - `Ctrl` + `K`: This kills all currently running scripts. This does not work as expected, see [Issue #1](https://github.com/FishingHacks/qrunner/issues/1)
+
+# Tabs
+
+The main concept are "tabs". Tabs are different pages to split up content easily. The tabbar can be found right underneath the searchbar. You can navigate to a tab by clicking on it or using `←` or `→` to reach it.
 
 ## `Scripts` Tab
 
