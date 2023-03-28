@@ -780,7 +780,7 @@ function $(command: string): Promise<Process>;
 
 ```typescript
 const program = await arg('Check for program with name:');
-const proc = $(program + ' -v');
+const proc = await $(program + ' -v');
 if (proc.statusCode !== 0 || proc.errored)
     notify('Program checker', program + ' is not installed!');
 else notify('Program checker', program + ' is installed!');
@@ -1202,7 +1202,7 @@ declare function send(channel: Channel, data: any): Promise<void>;
 **Example**
 
 ```typescript
-send(channels.OPEN, { path: await arg('path') });
+send(Channel.OPEN, { path: await arg('path') });
 ```
 
 ---
@@ -1224,7 +1224,7 @@ function sendWithResponse(channel: Channel, data: any): Promise<any>;
 **Example**
 
 ```typescript
-const secret = await sendWithResponse(channels.GET_ENV, { key: 'some_secret' });
+const secret = await sendWithResponse(Channel.GET_ENV, { key: 'some_secret' });
 console.log('Secret:', secret);
 ```
 
@@ -1410,7 +1410,7 @@ function spawn(name: string, args: string[], options?: any): void;
 **Example**
 
 ```typescript
-spawn('discord');
+spawn('discord', []);
 notify('Launcher', 'launched discord');
 ```
 
@@ -1431,7 +1431,7 @@ function highlight(code: string, language?: string): string;
 **Example**
 
 ```typescript
-const html = `<style>${getHljsStyle('atom-one-dark')}</style><pre>${highlight(
+const html = `<style>${getHljsStyle('atom-one-dark.css')}</style><pre>${highlight(
     'console.log("Hiiii!");',
     'javascript'
 )}</pre>`;
@@ -1455,7 +1455,7 @@ function getHljsStyle(style: string): string;
 **Example**
 
 ```typescript
-const html = `<style>${getHljsStyle('atom-one-dark')}</style><pre>${highlight(
+const html = `<style>${getHljsStyle('atom-one-dark.css')}</style><pre>${highlight(
     'console.log("Hiiii!");',
     'javascript'
 )}</pre>`;
@@ -1485,7 +1485,7 @@ function getHTML() {
     return `<h1>${now.getHours()}:${now.getMinutes()}:${now.getSeconds()}</h1>`;
 }
 const w_id = await widget(getHTML());
-setTimeout(() => updateWidget(w_id, getHTML()), 250);
+setInterval(() => updateWidget(w_id, getHTML()), 250);
 ```
 
 ---
@@ -1531,7 +1531,7 @@ function getHTML() {
     return `<h1>${now.getHours()}:${now.getMinutes()}:${now.getSeconds()}</h1>`;
 }
 const w_id = await widget(getHTML());
-setTimeout(() => updateWidget(w_id, getHTML()), 250);
+setInterval(() => updateWidget(w_id, getHTML()), 250);
 ```
 
 ---
@@ -1554,7 +1554,6 @@ function get(url: URL | string): Promise<any>;
 
 ```typescript
 const stars = await get('https://api.github.com/repos/FishingHacks/qrunner')
-    .then((res) => res.json())
     .then((json) => json?.stargazers_count);
 if (!stars) throw new Error('Could not fetch star amount');
 else console.log('Stars in %s: %d!', 'FishingHacks/qrunner', stars);
@@ -1584,7 +1583,7 @@ function db<T extends any[] | Record<PropertyKey, any>>(
 ```typescript
 const { value, write } = db('value', { value: '' });
 
-setTabs('value', 'set-value');
+setTabs(['value', 'set-value']);
 
 onTab('set-value', async () => {
     value.value = await textarea('new value');
@@ -1592,7 +1591,7 @@ onTab('set-value', async () => {
     setTab('value');
 });
 
-onTab('value', () => div(value));
+onTab('value', () => div(value.value));
 ```
 
 ---
@@ -1647,7 +1646,7 @@ function setTabs(tabs: (string | Tab)[]): void;
 **Example**
 
 ```typescript
-setTabs('a', 'b');
+setTabs(['a', 'b']);
 
 onTab('a', async () => await arg('a'));
 onTab('b', async () => await arg('b'));
@@ -1668,7 +1667,7 @@ function removeTabs(): void;
 > **Supports**: Linux Windows MacOS
 
 ```typescript
-setTabs('test-tab', 'remove-tabs');
+setTabs(['test-tab', 'remove-tabs']);
 
 onTab('remove-tabs', removeTabs);
 onTab('test-tab', async () => await arg('test-tab'));
@@ -1691,7 +1690,7 @@ function onTab(name: string, cb: () => any): () => void;
 **Example**
 
 ```typescript
-setTabs('a', 'b');
+setTabs(['a', 'b']);
 
 onTab('a', async () => await arg('a'));
 onTab('b', async () => await arg('b'));
@@ -1714,7 +1713,7 @@ function div(code: string): void;
 **Example**
 
 ```typescript
-const html = `<style>${getHljsStyle('atom-one-dark')}</style><pre>${highlight(
+const html = `<style>${getHljsStyle('atom-one-dark.css')}</style><pre>${highlight(
     'console.log("Hiiii!");',
     'javascript'
 )}</pre>`;
@@ -1762,7 +1761,7 @@ function setTab(name: string): void;
 **Example**
 
 ```typescript
-setTabs('normal', 'cant-reach');
+setTabs(['normal', 'cant-reach']);
 
 onTab('cant-reach', () => setTab('normal'));
 ```
@@ -1870,7 +1869,7 @@ function closeWidget(widgetId: string): void;
 const w_id = await widget('<p>10</p>');
 await sleep({ seconds: 1 });
 for (let i = 9; i > 0; --i) {
-    updateWidget(w_id, '<p>' i + '</p>');
+    updateWidget(w_id, '<p>' + i + '</p>');
     await sleep({ seconds: 1 });
 }
 closeWidget(w_id);
